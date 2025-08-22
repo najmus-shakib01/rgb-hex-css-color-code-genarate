@@ -26,16 +26,32 @@ const updateColor = () => {
 
     colorBox.style.backgroundColor = rgb;
     colorCode.innerHTML = `<br> <strong>RGB : </strong> ${rgb} <br/><br/> <strong>HEX : </strong> ${hex}`;
-    colorCode.setAttribute('data-hex', hex); // hex save kore raklam copy korar jonno
+
+    //hex & rgb save kore raklam jeno duitai copy kora jay
+    colorCode.setAttribute('data-rgb', rgb);
+    colorCode.setAttribute('data-hex', hex);
 }
 
-// color code copy
-const copycolorCode = () => {
+// color code copy rgb
+const CopyRGB = () => {
+    const rgbCode = document.getElementById('colorCode').getAttribute('data-rgb');
+
+    navigator.clipboard.writeText(rgbCode)
+        .then(() => {
+            alert(`RGB Code (${rgbCode}) Color Code Copy Successfully!`);
+        })
+        .catch((err) => {
+            console.error("Failed To Copy : ", err);
+        });
+}
+
+// color code copy hex
+const CopyHEX = () => {
     const hexCode = document.getElementById('colorCode').getAttribute('data-hex');
 
     navigator.clipboard.writeText(hexCode)
         .then(() => {
-            alert('Color Code Copy Successfully!');
+            alert(`HEX Code (${hexCode}) Color Code Copy Successfully!`);
         })
         .catch((err) => {
             console.error("Failed To Copy : ", err);
@@ -43,7 +59,8 @@ const copycolorCode = () => {
 }
 
 // button e click korle color code copy hobe
-document.getElementById("copyColorBtn").addEventListener("click", copycolorCode);
+document.getElementById("copyRGBBtn").addEventListener("click", CopyRGB);
+document.getElementById("copyHEXBtn").addEventListener("click", CopyHEX);
 
 //show a color automatically & page load
-// window.addEventListener('load', updateColor);
+window.addEventListener('load', updateColor);

@@ -25,23 +25,24 @@ body {
     margin-top: 30px;
 }
 
-.copyColorBtn {
+.copyHEXBtn {
     background-color: darkslategray;
     color: whitesmoke;
     padding: 0.8rem 2rem;
     border-radius: 0.3rem;
     border: none;
-    outline: none;
-    cursor: pointer;
+}
+
+.copyRGBBtn {
+    background-color: mediumslateblue;
+    color: whitesmoke;
+    padding: 0.8rem 2rem;
+    border-radius: 0.3rem;
+    border: none;
 }
 
 #colorCode {
     font-size: 1.5rem;
-}
-
-.copyColorBtn:hover {
-    background-color: gray;
-    color: black;
 }
 
 .genaretNewColor {
@@ -53,9 +54,4 @@ body {
     outline: none;
     cursor: pointer;
     margin-top: 20px;
-}
-
-.genaretNewColor:hover {
-    background-color: aquamarine;
-    color: black;
 }
