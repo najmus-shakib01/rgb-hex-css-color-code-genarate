@@ -1,0 +1,61 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.title {
+    margin-top: 50px;
+}
+
+.colorBox {
+    width: 15rem;
+    height: 15rem;
+    border: 0.1rem solid gray;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+
+.copyColorBtn {
+    background-color: darkslategray;
+    color: whitesmoke;
+    padding: 0.8rem 2rem;
+    border-radius: 0.3rem;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+#colorCode {
+    font-size: 1.5rem;
+}
+
+.copyColorBtn:hover {
+    background-color: gray;
+    color: black;
+}
+
+.genaretNewColor {
+    background-color: darkcyan;
+    color: whitesmoke;
+    padding: 0.8rem 1.8rem;
+    border-radius: 0.3rem;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.genaretNewColor:hover {
+    background-color: aquamarine;
+    color: black;
+}
